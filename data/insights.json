@@ -5,8 +5,8 @@
       "values": {
         "13-17": 45,
         "18-24": 269,
-        "25-34": 489,
-        "35-44": 373,
+        "25-34": 490,
+        "35-44": 374,
         "45-54": 239,
         "55-64": 111,
         "65+": 41
@@ -15,50 +15,50 @@
     "city": {
       "timeframe": "this_month",
       "values": {
+        "Alcester, England": 4,
         "Banbury, England": 11,
         "Bath, England": 4,
-        "Bedworth, England": 6,
+        "Bedworth, England": 5,
         "Berkswell, England": 6,
-        "Birmingham, England": 29,
+        "Birmingham, England": 28,
         "Brandon, England": 6,
         "Bristol, England": 7,
         "Bromsgrove, England": 3,
-        "Bubbenhall, England": 4,
+        "Bubbenhall, England": 5,
         "Buckingham, England": 3,
         "Cardiff, Wales": 10,
         "Coventry, England": 89,
         "Daventry, England": 6,
         "Evesham, England": 8,
-        "Henley in Arden, England": 3,
+        "Harrogate, England": 3,
         "Hereford, England": 5,
         "Hinckley, England": 7,
-        "Kenilworth, England": 82,
-        "Kidderminster, England": 3,
+        "Kenilworth, England": 81,
         "Leamington Spa, England": 392,
         "Liverpool, England": 4,
         "London, England": 38,
-        "Loughborough, England": 5,
+        "Loughborough, England": 6,
         "Madrid, Comunidad de Madrid": 10,
         "Manchester, England": 3,
+        "Melbourne, Victoria": 3,
         "Meriden, England": 6,
         "Northampton, England": 4,
         "Nottingham, England": 12,
-        "Nuneaton, England": 14,
+        "Nuneaton, England": 15,
         "Oxford, England": 5,
         "Redditch, England": 7,
         "Rugby, England": 40,
-        "Sialkot, Punjab": 30,
-        "Solihull, England": 17,
+        "Sialkot, Punjab": 31,
+        "Solihull, England": 18,
         "Southam, England": 37,
         "Stoneleigh, England": 10,
-        "Stratford-upon-Avon, England": 32,
+        "Stratford-upon-Avon, England": 33,
         "Sydney, New South Wales": 13,
-        "Warwick, England": 199,
+        "Warwick, England": 201,
         "Wellingborough, England": 4,
-        "West Bridgford, England": 4,
+        "West Bridgford, England": 3,
         "Woking, England": 4,
-        "Wolston, England": 5,
-        "Wolverhampton, England": 3,
+        "Wolston, England": 4,
         "Worcester, England": 10
       }
     },
@@ -66,8 +66,8 @@
       "timeframe": "this_month",
       "values": {
         "F": 403,
-        "M": 755,
-        "U": 409
+        "M": 756,
+        "U": 410
       }
     }
   },
@@ -173,97 +173,97 @@
       }
     }
   },
-  "generated_at": "2026-11-30T19:09:37.984030+00:00",
+  "generated_at": "2026-12-02T02:23:30.407728+00:00",
   "notes": [],
   "windows": {
     "30": {
       "facebook": {
         "current": {
-          "reach": 33814,
-          "views": 126735
+          "reach": 27963,
+          "views": 113095
         },
         "prior": {
-          "reach": 35133,
-          "views": 121148
+          "reach": 39349,
+          "views": 133393
         },
         "reach_days": 28
       },
       "instagram": {
         "current": {
-          "accounts_engaged": 1749,
-          "comments": 47,
-          "likes": 3691,
+          "accounts_engaged": 1639,
+          "comments": 42,
+          "likes": 3363,
           "profile_links_taps": 0,
-          "reach": 23801,
-          "saves": 62,
-          "shares": 356,
-          "total_interactions": 4580,
-          "views": 172415
+          "reach": 20902,
+          "saves": 58,
+          "shares": 318,
+          "total_interactions": 4153,
+          "views": 155456
         },
         "follows": {
-          "FOLLOWER": 73,
+          "FOLLOWER": 70,
           "NON_FOLLOWER": 13
         },
         "link_taps_by_button": {},
         "prior": {
-          "accounts_engaged": 736,
-          "comments": 31,
-          "likes": 2774,
+          "accounts_engaged": 844,
+          "comments": 36,
+          "likes": 2982,
           "profile_links_taps": 0,
-          "reach": 13540,
-          "saves": 27,
-          "shares": 189,
-          "total_interactions": 3265,
-          "views": 121334
+          "reach": 16810,
+          "saves": 31,
+          "shares": 226,
+          "total_interactions": 3565,
+          "views": 134401
         },
         "unavailable": {},
         "views_by_follower_type": {
-          "FOLLOWER": 70836,
-          "NON_FOLLOWER": 101579
+          "FOLLOWER": 64525,
+          "NON_FOLLOWER": 90931
         },
         "views_by_product_type": {
-          "AD": 6597,
-          "CAROUSEL_CONTAINER": 56618,
+          "AD": 6115,
+          "CAROUSEL_CONTAINER": 48820,
           "IGTV": 3,
-          "POST": 72074,
-          "REEL": 6260,
-          "STORY": 30863
+          "POST": 63621,
+          "REEL": 7082,
+          "STORY": 29815
         }
       },
       "range": {
         "current": [
-          "2026-10-31",
-          "2026-11-30"
+          "2026-11-02",
+          "2026-12-02"
         ],
         "prior": [
-          "2026-10-01",
-          "2026-10-31"
+          "2026-10-03",
+          "2026-11-02"
         ]
       }
     },
     "90": {
       "facebook": {
         "current": {
-          "views": 365921
+          "views": 367219
         },
         "prior": {
-          "views": 141079
+          "views": 140821
         },
         "reach_days": null
       },
       "instagram": {
         "current": {
           "comments": 90,
-          "likes": 8515,
+          "likes": 8567,
           "profile_links_taps": 0,
-          "saves": 112,
-          "shares": 648,
-          "total_interactions": 10177,
-          "views": 385278
+          "saves": 113,
+          "shares": 644,
+          "total_interactions": 10222,
+          "views": 386996
         },
         "follows": {
-          "FOLLOWER": 209,
-          "NON_FOLLOWER": 39
+          "FOLLOWER": 208,
+          "NON_FOLLOWER": 38
         },
         "link_taps_by_button": {},
         "prior": {},
@@ -271,27 +271,27 @@
           "prior": "Instagram keeps account data for 90 days"
         },
         "views_by_follower_type": {
-          "FOLLOWER": 179418,
-          "NON_FOLLOWER": 205849,
+          "FOLLOWER": 179677,
+          "NON_FOLLOWER": 207308,
           "UNKNOWN": 11
         },
         "views_by_product_type": {
           "AD": 10871,
-          "CAROUSEL_CONTAINER": 149576,
+          "CAROUSEL_CONTAINER": 149515,
           "IGTV": 9,
-          "POST": 135814,
-          "REEL": 30172,
-          "STORY": 58836
+          "POST": 136666,
+          "REEL": 31194,
+          "STORY": 58741
         }
       },
       "range": {
         "current": [
-          "2026-09-01",
-          "2026-11-30"
+          "2026-09-03",
+          "2026-12-02"
         ],
         "prior": [
-          "2026-06-03",
-          "2026-09-01"
+          "2026-06-05",
+          "2026-09-03"
         ]
       }
     }
