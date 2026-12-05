@@ -917,6 +917,33 @@
     "permalink": "https://www.instagram.com/stories/leamingtonrfc/4030326282067705927",
     "published_at": "2026-11-14T16:05:52+0000"
   },
+  "18136737928690252": {
+    "age_hours_at_last_check": 3.1,
+    "below_five": [],
+    "checks": 1,
+    "first_seen": "2026-12-05T18:56+00:00",
+    "id": "18136737928690252",
+    "last_checked": "2026-12-05T18:56+00:00",
+    "media_type": "VIDEO",
+    "metrics": {
+      "follows": 0,
+      "link_clicks": 0,
+      "profile_visits": 3,
+      "reach": 273,
+      "replies": 1,
+      "shares": 1,
+      "total_interactions": 2,
+      "views": 377
+    },
+    "navigation": {
+      "swipe_forward": 21,
+      "tap_back": 1,
+      "tap_exit": 94,
+      "tap_forward": 160
+    },
+    "permalink": "https://www.instagram.com/stories/leamingtonrfc/4045539123876910997",
+    "published_at": "2026-12-05T15:51:05+0000"
+  },
   "18150803932490010": {
     "age_hours_at_last_check": 16.6,
     "below_five": [],
