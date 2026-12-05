@@ -5,8 +5,8 @@
       "values": {
         "13-17": 45,
         "18-24": 269,
-        "25-34": 491,
-        "35-44": 374,
+        "25-34": 492,
+        "35-44": 376,
         "45-54": 239,
         "55-64": 111,
         "65+": 41
@@ -22,41 +22,41 @@
         "Berkswell, England": 6,
         "Birmingham, England": 29,
         "Brandon, England": 6,
-        "Bristol, England": 7,
-        "Bubbenhall, England": 5,
+        "Bristol, England": 6,
+        "Bubbenhall, England": 4,
         "Buckingham, England": 3,
         "Cardiff, Wales": 10,
-        "Coventry, England": 86,
+        "Cirencester, England": 3,
+        "Coventry, England": 89,
         "Daventry, England": 7,
         "Evesham, England": 9,
+        "Harrogate, England": 4,
         "Henley in Arden, England": 4,
         "Hereford, England": 5,
         "Hinckley, England": 6,
-        "Isleworth, England": 3,
         "Kenilworth, England": 80,
-        "Leamington Spa, England": 401,
+        "Leamington Spa, England": 398,
         "Liverpool, England": 4,
-        "London, England": 39,
+        "London, England": 40,
         "Loughborough, England": 6,
         "Madrid, Comunidad de Madrid": 10,
-        "Melbourne, Victoria": 3,
+        "Manchester, England": 3,
         "Meriden, England": 6,
         "Northampton, England": 4,
         "Nottingham, England": 12,
         "Nuneaton, England": 15,
         "Oxford, England": 5,
-        "Redditch, England": 6,
-        "Rugby, England": 38,
+        "Redditch, England": 8,
+        "Rugby, England": 39,
         "Sialkot, Punjab": 30,
         "Solihull, England": 16,
         "Southam, England": 35,
-        "Stoneleigh, England": 9,
+        "Stoneleigh, England": 8,
+        "Stourbridge, England": 3,
         "Stratford-upon-Avon, England": 33,
         "Sydney, New South Wales": 13,
-        "Warrington, England": 3,
-        "Warwick, England": 201,
+        "Warwick, England": 200,
         "Wellingborough, England": 4,
-        "West Bridgford, England": 3,
         "Woking, England": 4,
         "Wolston, England": 5,
         "Worcester, England": 10
@@ -66,7 +66,7 @@
       "timeframe": "this_month",
       "values": {
         "F": 403,
-        "M": 758,
+        "M": 761,
         "U": 409
       }
     }
@@ -173,96 +173,96 @@
       }
     }
   },
-  "generated_at": "2026-12-04T14:50:54.888418+00:00",
+  "generated_at": "2026-12-05T15:38:05.756676+00:00",
   "notes": [],
   "windows": {
     "30": {
       "facebook": {
         "current": {
-          "reach": 23034,
-          "views": 97626
+          "reach": 21025,
+          "views": 92540
         },
         "prior": {
-          "reach": 46097,
-          "views": 151336
+          "reach": 47607,
+          "views": 158334
         },
         "reach_days": 28
       },
       "instagram": {
         "current": {
-          "accounts_engaged": 1626,
-          "comments": 40,
-          "likes": 3321,
+          "accounts_engaged": 1597,
+          "comments": 41,
+          "likes": 3339,
           "profile_links_taps": 0,
-          "reach": 18978,
-          "saves": 58,
-          "shares": 260,
-          "total_interactions": 3990,
-          "views": 152812
+          "reach": 17933,
+          "saves": 54,
+          "shares": 217,
+          "total_interactions": 3917,
+          "views": 153158
         },
         "follows": {
-          "FOLLOWER": 61,
+          "FOLLOWER": 67,
           "NON_FOLLOWER": 13
         },
         "link_taps_by_button": {},
         "prior": {
-          "accounts_engaged": 917,
+          "accounts_engaged": 953,
           "comments": 38,
-          "likes": 3174,
+          "likes": 3231,
           "profile_links_taps": 0,
-          "reach": 20421,
-          "saves": 33,
-          "shares": 280,
-          "total_interactions": 3874,
-          "views": 141102
+          "reach": 21954,
+          "saves": 37,
+          "shares": 326,
+          "total_interactions": 4031,
+          "views": 143735
         },
         "unavailable": {},
         "views_by_follower_type": {
-          "FOLLOWER": 63765,
-          "NON_FOLLOWER": 89047
+          "FOLLOWER": 64196,
+          "NON_FOLLOWER": 88962
         },
         "views_by_product_type": {
-          "AD": 4271,
-          "CAROUSEL_CONTAINER": 45664,
+          "AD": 3410,
+          "CAROUSEL_CONTAINER": 47017,
           "IGTV": 3,
-          "POST": 66703,
-          "REEL": 6487,
-          "STORY": 29684
+          "POST": 67651,
+          "REEL": 5846,
+          "STORY": 29231
         }
       },
       "range": {
         "current": [
-          "2026-11-04",
-          "2026-12-04"
+          "2026-11-05",
+          "2026-12-05"
         ],
         "prior": [
-          "2026-10-05",
-          "2026-11-04"
+          "2026-10-06",
+          "2026-11-05"
         ]
       }
     },
     "90": {
       "facebook": {
         "current": {
-          "views": 372871
+          "views": 374918
         },
         "prior": {
-          "views": 136965
+          "views": 133623
         },
         "reach_days": null
       },
       "instagram": {
         "current": {
-          "comments": 90,
-          "likes": 8704,
+          "comments": 91,
+          "likes": 8757,
           "profile_links_taps": 0,
           "saves": 116,
           "shares": 642,
-          "total_interactions": 10360,
-          "views": 392320
+          "total_interactions": 10415,
+          "views": 394335
         },
         "follows": {
-          "FOLLOWER": 207,
+          "FOLLOWER": 209,
           "NON_FOLLOWER": 39
         },
         "link_taps_by_button": {},
@@ -271,27 +271,27 @@
           "prior": "Instagram keeps account data for 90 days"
         },
         "views_by_follower_type": {
-          "FOLLOWER": 179800,
-          "NON_FOLLOWER": 212509,
+          "FOLLOWER": 179918,
+          "NON_FOLLOWER": 214406,
           "UNKNOWN": 11
         },
         "views_by_product_type": {
           "AD": 10871,
-          "CAROUSEL_CONTAINER": 150039,
+          "CAROUSEL_CONTAINER": 151836,
           "IGTV": 9,
-          "POST": 142664,
-          "REEL": 31339,
-          "STORY": 57398
+          "POST": 144384,
+          "REEL": 31407,
+          "STORY": 55828
         }
       },
       "range": {
         "current": [
-          "2026-09-05",
-          "2026-12-04"
+          "2026-09-06",
+          "2026-12-05"
         ],
         "prior": [
-          "2026-06-07",
-          "2026-09-05"
+          "2026-06-08",
+          "2026-09-06"
         ]
       }
     }
