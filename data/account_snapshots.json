@@ -769,6 +769,16 @@
     },
     "platform": "facebook"
   },
+  "facebook:2026-12-06": {
+    "date": "2026-12-06",
+    "fetched_at": "2026-12-06T15:36:59.730849+00:00",
+    "metrics": {
+      "fan_count": 2226,
+      "page_media_view": 2559,
+      "page_total_media_view_unique": 1011
+    },
+    "platform": "facebook"
+  },
   "instagram:2026-09-19": {
     "date": "2026-09-19",
     "fetched_at": "2026-09-19T17:37:21.625805+00:00",
@@ -1536,6 +1546,16 @@
       "followers_count": 1596,
       "reach": 1782,
       "views": 6948
+    },
+    "platform": "instagram"
+  },
+  "instagram:2026-12-06": {
+    "date": "2026-12-06",
+    "fetched_at": "2026-12-06T15:37:00.668275+00:00",
+    "metrics": {
+      "followers_count": 1599,
+      "reach": 3471,
+      "views": 10548
     },
     "platform": "instagram"
   }
