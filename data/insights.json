@@ -3,11 +3,11 @@
     "age": {
       "timeframe": "this_month",
       "values": {
-        "13-17": 48,
-        "18-24": 267,
-        "25-34": 493,
-        "35-44": 382,
-        "45-54": 240,
+        "13-17": 47,
+        "18-24": 268,
+        "25-34": 494,
+        "35-44": 383,
+        "45-54": 241,
         "55-64": 113,
         "65+": 42
       }
@@ -16,48 +16,48 @@
       "timeframe": "this_month",
       "values": {
         "Alcester, England": 4,
+        "Baginton, England": 3,
         "Banbury, England": 10,
         "Bath, England": 5,
-        "Bedworth, England": 6,
+        "Bedworth, England": 7,
         "Berkswell, England": 6,
-        "Birmingham, England": 29,
+        "Birmingham, England": 30,
         "Brandon, England": 6,
-        "Bristol, England": 6,
+        "Bristol, England": 7,
+        "Bubbenhall, England": 4,
         "Cardiff, Wales": 10,
-        "Coventry, England": 91,
+        "Coventry, England": 90,
         "Daventry, England": 7,
         "Evesham, England": 8,
-        "Glasgow, Scotland": 3,
         "Henley in Arden, England": 4,
         "Hereford, England": 6,
         "Hinckley, England": 6,
         "Kenilworth, England": 81,
-        "Leamington Spa, England": 397,
+        "Leamington Spa, England": 392,
         "Leeds, England": 4,
-        "Liverpool, England": 4,
-        "London, England": 47,
+        "Liverpool, England": 3,
+        "London, England": 52,
         "Loughborough, England": 5,
         "Madrid, Comunidad de Madrid": 9,
-        "Manchester, England": 4,
+        "Melbourne, Victoria": 3,
         "Meriden, England": 6,
         "Northampton, England": 4,
         "Nottingham, England": 12,
         "Nuneaton, England": 17,
         "Oxford, England": 5,
         "Redditch, England": 7,
-        "Rugby, England": 38,
-        "Sialkot, Punjab": 28,
+        "Rugby, England": 40,
+        "Sialkot, Punjab": 29,
         "Solihull, England": 16,
-        "Southam, England": 36,
-        "Stockport, England": 3,
+        "Southam, England": 37,
         "Stoneleigh, England": 11,
         "Stourbridge, England": 4,
-        "Stratford-upon-Avon, England": 33,
+        "Stratford-upon-Avon, England": 32,
         "Sydney, New South Wales": 13,
-        "Warwick, England": 196,
+        "Warwick, England": 201,
         "Wellingborough, England": 4,
         "Woking, England": 4,
-        "Wolston, England": 6,
+        "Wolston, England": 5,
         "Wolverhampton, England": 4,
         "Worcester, England": 10
       }
@@ -66,8 +66,8 @@
       "timeframe": "this_month",
       "values": {
         "F": 404,
-        "M": 769,
-        "U": 412
+        "M": 771,
+        "U": 413
       }
     }
   },
@@ -84,30 +84,30 @@
         "Birmingham, UK": 26,
         "Bolton, UK": 3,
         "Bristol, UK": 5,
-        "Bromsgrove, UK": 4,
+        "Bromsgrove, UK": 5,
         "Bubbenhall, UK": 8,
         "Cardiff, UK": 4,
         "Coventry, UK": 128,
         "Daventry, UK": 4,
         "Evesham, UK": 7,
+        "Glasgow, UK": 4,
         "Halesowen, UK": 4,
         "Hereford, UK": 7,
         "Hinckley, UK": 9,
         "Islamabad, Islamabad Capital Territory, Pakistan": 13,
         "Kenilworth, UK": 69,
         "Kidderminster, UK": 5,
-        "Leamington Spa, UK": 519,
+        "Leamington Spa, UK": 517,
         "Ledbury, UK": 4,
         "Leicester, UK": 5,
-        "London, UK": 21,
+        "London, UK": 22,
         "Loughborough, UK": 4,
-        "Ludlow, UK": 3,
         "Madrid, Spain": 9,
         "Melton Mowbray, UK": 3,
         "Northampton, UK": 4,
         "Norwich, UK": 4,
         "Nuneaton, UK": 18,
-        "Pescia, Tuscany, Italy": 12,
+        "Pescia, Tuscany, Italy": 11,
         "Redditch, UK": 5,
         "Rugby, UK": 56,
         "Shipston on Stour, UK": 8,
@@ -117,7 +117,7 @@
         "Stoneleigh, UK": 4,
         "Stratford-upon-Avon, UK": 34,
         "Sydney, NSW, Australia": 8,
-        "Warwick, UK": 277,
+        "Warwick, UK": 278,
         "Wexford, Ireland": 6,
         "Wolston, UK": 4
       }
@@ -173,97 +173,96 @@
       }
     }
   },
-  "generated_at": "2026-12-13T21:31:30.247800+00:00",
+  "generated_at": "2026-12-15T01:37:52.752089+00:00",
   "notes": [],
   "windows": {
     "30": {
       "facebook": {
         "current": {
-          "reach": 14150,
-          "views": 65996
+          "reach": 13681,
+          "views": 60983
         },
         "prior": {
-          "reach": 49515,
-          "views": 159685
+          "reach": 47509,
+          "views": 156805
         },
         "reach_days": 28
       },
       "instagram": {
         "current": {
-          "accounts_engaged": 1446,
-          "comments": 40,
-          "likes": 2828,
+          "accounts_engaged": 985,
+          "comments": 17,
+          "likes": 2078,
           "profile_links_taps": 0,
-          "reach": 11211,
-          "saves": 37,
-          "shares": 118,
-          "total_interactions": 3077,
-          "views": 119634
+          "reach": 11004,
+          "saves": 23,
+          "shares": 93,
+          "total_interactions": 2263,
+          "views": 96189
         },
         "follows": {
-          "FOLLOWER": 59,
-          "NON_FOLLOWER": 10
+          "FOLLOWER": 50,
+          "NON_FOLLOWER": 12
         },
         "link_taps_by_button": {},
         "prior": {
-          "accounts_engaged": 1059,
-          "comments": 36,
-          "likes": 3395,
+          "accounts_engaged": 1507,
+          "comments": 57,
+          "likes": 3938,
           "profile_links_taps": 0,
-          "reach": 28305,
-          "saves": 50,
-          "shares": 420,
-          "total_interactions": 3974,
-          "views": 166019
+          "reach": 28158,
+          "saves": 63,
+          "shares": 425,
+          "total_interactions": 4552,
+          "views": 182311
         },
         "unavailable": {},
         "views_by_follower_type": {
-          "FOLLOWER": 47661,
-          "NON_FOLLOWER": 71973
+          "FOLLOWER": 40027,
+          "NON_FOLLOWER": 56162
         },
         "views_by_product_type": {
-          "AD": 1,
-          "CAROUSEL_CONTAINER": 48123,
+          "CAROUSEL_CONTAINER": 46275,
           "IGTV": 2,
-          "POST": 56463,
-          "REEL": 6271,
-          "STORY": 8774
+          "POST": 38311,
+          "REEL": 6272,
+          "STORY": 5329
         }
       },
       "range": {
         "current": [
-          "2026-11-13",
-          "2026-12-13"
+          "2026-11-15",
+          "2026-12-15"
         ],
         "prior": [
-          "2026-10-14",
-          "2026-11-13"
+          "2026-10-16",
+          "2026-11-15"
         ]
       }
     },
     "90": {
       "facebook": {
         "current": {
-          "views": 329797
+          "views": 314151
         },
         "prior": {
-          "views": 175854
+          "views": 190408
         },
         "reach_days": null
       },
       "instagram": {
         "current": {
           "comments": 90,
-          "likes": 8337,
+          "likes": 8220,
           "profile_links_taps": 0,
-          "saves": 108,
-          "shares": 643,
-          "total_interactions": 9354,
-          "views": 380154
+          "saves": 106,
+          "shares": 636,
+          "total_interactions": 9223,
+          "views": 375945
         },
         "follows": {
-          "FOLLOWER": 202,
-          "NON_FOLLOWER": 38
+          "FOLLOWER": 195,
+          "NON_FOLLOWER": 40
         },
         "link_taps_by_button": {},
         "prior": {},
@@ -271,27 +270,27 @@
           "prior": "Instagram keeps account data for 90 days"
         },
         "views_by_follower_type": {
-          "FOLLOWER": 177166,
-          "NON_FOLLOWER": 202987,
+          "FOLLOWER": 175262,
+          "NON_FOLLOWER": 200682,
           "UNKNOWN": 1
         },
         "views_by_product_type": {
-          "AD": 9503,
-          "CAROUSEL_CONTAINER": 161430,
+          "AD": 9092,
+          "CAROUSEL_CONTAINER": 159325,
           "IGTV": 9,
-          "POST": 137308,
-          "REEL": 19993,
-          "STORY": 51911
+          "POST": 136388,
+          "REEL": 19617,
+          "STORY": 51514
         }
       },
       "range": {
         "current": [
-          "2026-09-14",
-          "2026-12-13"
+          "2026-09-16",
+          "2026-12-15"
         ],
         "prior": [
-          "2026-06-16",
-          "2026-09-14"
+          "2026-06-18",
+          "2026-09-16"
         ]
       }
     }
