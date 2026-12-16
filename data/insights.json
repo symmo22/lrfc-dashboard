@@ -84,7 +84,7 @@
         "Birmingham, UK": 26,
         "Bolton, UK": 3,
         "Bristol, UK": 5,
-        "Bromsgrove, UK": 5,
+        "Bromsgrove, UK": 4,
         "Bubbenhall, UK": 8,
         "Cardiff, UK": 4,
         "Coventry, UK": 128,
@@ -95,14 +95,15 @@
         "Hereford, UK": 6,
         "Hinckley, UK": 9,
         "Islamabad, Islamabad Capital Territory, Pakistan": 13,
-        "Kenilworth, UK": 68,
+        "Kenilworth, UK": 67,
         "Kidderminster, UK": 5,
-        "Leamington Spa, UK": 517,
+        "Leamington Spa, UK": 522,
         "Ledbury, UK": 4,
         "Leicester, UK": 5,
         "London, UK": 23,
         "Loughborough, UK": 4,
         "Madrid, Spain": 9,
+        "Melton Mowbray, UK": 3,
         "Northampton, UK": 4,
         "Norwich, UK": 4,
         "Nuneaton, UK": 18,
@@ -111,13 +112,12 @@
         "Rugby, UK": 56,
         "Shipston on Stour, UK": 8,
         "Sialkot, Punjab, Pakistan": 27,
-        "Solihull, UK": 14,
+        "Solihull, UK": 13,
         "Southam, UK": 53,
         "Stoneleigh, UK": 4,
         "Stratford-upon-Avon, UK": 35,
         "Sydney, NSW, Australia": 8,
-        "Warwick, UK": 278,
-        "Wellingborough, UK": 3,
+        "Warwick, UK": 275,
         "Wexford, Ireland": 6,
         "Wolston, UK": 4
       }
@@ -173,14 +173,14 @@
       }
     }
   },
-  "generated_at": "2026-12-16T02:20:46.765799+00:00",
+  "generated_at": "2026-12-16T17:14:58.301913+00:00",
   "notes": [],
   "windows": {
     "30": {
       "facebook": {
         "current": {
-          "reach": 13073,
-          "views": 58368
+          "reach": 13086,
+          "views": 58406
         },
         "prior": {
           "reach": 47045,
@@ -198,7 +198,7 @@
           "saves": 20,
           "shares": 83,
           "total_interactions": 1965,
-          "views": 83076
+          "views": 83081
         },
         "follows": {
           "FOLLOWER": 44,
@@ -218,12 +218,12 @@
         },
         "unavailable": {},
         "views_by_follower_type": {
-          "FOLLOWER": 35009,
-          "NON_FOLLOWER": 48067
+          "FOLLOWER": 35010,
+          "NON_FOLLOWER": 48071
         },
         "views_by_product_type": {
-          "CAROUSEL_CONTAINER": 42067,
-          "POST": 32449,
+          "CAROUSEL_CONTAINER": 42068,
+          "POST": 32453,
           "REEL": 6218,
           "STORY": 2342
         }
@@ -242,7 +242,7 @@
     "90": {
       "facebook": {
         "current": {
-          "views": 310642
+          "views": 310680
         },
         "prior": {
           "views": 190853
@@ -257,7 +257,7 @@
           "saves": 106,
           "shares": 635,
           "total_interactions": 9213,
-          "views": 375476
+          "views": 375481
         },
         "follows": {
           "FOLLOWER": 196,
@@ -269,15 +269,15 @@
           "prior": "Instagram keeps account data for 90 days"
         },
         "views_by_follower_type": {
-          "FOLLOWER": 175119,
-          "NON_FOLLOWER": 200356,
+          "FOLLOWER": 175120,
+          "NON_FOLLOWER": 200360,
           "UNKNOWN": 1
         },
         "views_by_product_type": {
           "AD": 8946,
-          "CAROUSEL_CONTAINER": 159284,
+          "CAROUSEL_CONTAINER": 159285,
           "IGTV": 9,
-          "POST": 136179,
+          "POST": 136183,
           "REEL": 19518,
           "STORY": 51540
         }
