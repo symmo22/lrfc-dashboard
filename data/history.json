@@ -13000,6 +13000,22 @@
      "0": 241,
      "1": 27
     }
+   },
+   "2026-12-18": {
+    "follows": 0,
+    "page_follows": 2227,
+    "page_views": 71,
+    "unfollows": 0,
+    "viewers": 141,
+    "views": 517,
+    "views_by_is_from_ads": {
+     "0": 517,
+     "1": 0
+    },
+    "views_by_is_from_followers": {
+     "0": 439,
+     "1": 78
+    }
    }
   },
   "instagram": {
@@ -15268,15 +15284,28 @@
    "2026-12-17": {
     "accounts_engaged": 1,
     "comments": 0,
-    "follows": 0,
+    "follows": 1,
     "likes": 1,
     "profile_links_taps": 0,
     "reach": 60,
     "saves": 0,
     "shares": 0,
     "total_interactions": 1,
-    "unfollows": 0,
+    "unfollows": 1,
     "views": 516
+   },
+   "2026-12-18": {
+    "accounts_engaged": 1,
+    "comments": 0,
+    "follows": 0,
+    "likes": 1,
+    "profile_links_taps": 0,
+    "reach": 65,
+    "saves": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "unfollows": 0,
+    "views": 342
    }
   }
  },
@@ -16280,7 +16309,8 @@
    "2026-12-14": 13681,
    "2026-12-15": 13086,
    "2026-12-16": 12004,
-   "2026-12-17": 11466
+   "2026-12-17": 11466,
+   "2026-12-18": 11029
   },
   "instagram": {
    "2026-07-25": 4267,
@@ -16428,8 +16458,9 @@
    "2026-12-14": 11004,
    "2026-12-15": 10415,
    "2026-12-16": 10351,
-   "2026-12-17": 10333
+   "2026-12-17": 10333,
+   "2026-12-18": 10327
   }
  },
- "updated": "2026-12-18T12:42:23.953995+00:00"
+ "updated": "2026-12-19T12:04:10.092333+00:00"
 }
