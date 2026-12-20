@@ -135,28 +135,28 @@
     "published_at": "2026-11-15T10:50:45+0000"
   },
   "17933546034186246": {
-    "age_hours_at_last_check": 6.7,
+    "age_hours_at_last_check": 10.7,
     "below_five": [],
-    "checks": 2,
+    "checks": 3,
     "first_seen": "2026-12-20T13:45+00:00",
     "id": "17933546034186246",
-    "last_checked": "2026-12-20T18:48+00:00",
+    "last_checked": "2026-12-20T22:47+00:00",
     "media_type": "IMAGE",
     "metrics": {
       "follows": 0,
       "link_clicks": 0,
-      "profile_visits": 0,
-      "reach": 357,
+      "profile_visits": 1,
+      "reach": 434,
       "replies": 0,
       "shares": 0,
-      "total_interactions": 9,
-      "views": 449
+      "total_interactions": 10,
+      "views": 532
     },
     "navigation": {
-      "swipe_forward": 29,
-      "tap_back": 24,
-      "tap_exit": 79,
-      "tap_forward": 254
+      "swipe_forward": 38,
+      "tap_back": 25,
+      "tap_exit": 92,
+      "tap_forward": 301
     },
     "permalink": "https://www.instagram.com/stories/leamingtonrfc/4056297609393259109",
     "published_at": "2026-12-20T12:06:17+0000"
@@ -432,28 +432,28 @@
     "published_at": "2026-11-14T20:30:50+0000"
   },
   "18028545431719773": {
-    "age_hours_at_last_check": 7.8,
+    "age_hours_at_last_check": 11.8,
     "below_five": [],
-    "checks": 2,
+    "checks": 3,
     "first_seen": "2026-12-20T13:45+00:00",
     "id": "18028545431719773",
-    "last_checked": "2026-12-20T18:48+00:00",
+    "last_checked": "2026-12-20T22:47+00:00",
     "media_type": "VIDEO",
     "metrics": {
       "follows": 0,
       "link_clicks": 0,
       "profile_visits": 1,
-      "reach": 419,
+      "reach": 488,
       "replies": 0,
       "shares": 0,
       "total_interactions": 7,
-      "views": 493
+      "views": 567
     },
     "navigation": {
-      "swipe_forward": 30,
-      "tap_back": 6,
-      "tap_exit": 66,
-      "tap_forward": 334
+      "swipe_forward": 40,
+      "tap_back": 7,
+      "tap_exit": 70,
+      "tap_forward": 382
     },
     "permalink": "https://www.instagram.com/stories/leamingtonrfc/4056264416375881246",
     "published_at": "2026-12-20T11:00:19+0000"
