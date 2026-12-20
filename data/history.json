@@ -12955,7 +12955,7 @@
    },
    "2026-12-15": {
     "follows": 0,
-    "page_follows": 2227,
+    "page_follows": 2226,
     "page_views": 59,
     "unfollows": 0,
     "viewers": 54,
@@ -12971,7 +12971,7 @@
    },
    "2026-12-16": {
     "follows": 0,
-    "page_follows": 2227,
+    "page_follows": 2226,
     "page_views": 38,
     "unfollows": 0,
     "viewers": 35,
@@ -12987,7 +12987,7 @@
    },
    "2026-12-17": {
     "follows": 0,
-    "page_follows": 2227,
+    "page_follows": 2226,
     "page_views": 38,
     "unfollows": 0,
     "viewers": 79,
@@ -13003,7 +13003,7 @@
    },
    "2026-12-18": {
     "follows": 0,
-    "page_follows": 2227,
+    "page_follows": 2226,
     "page_views": 71,
     "unfollows": 0,
     "viewers": 141,
@@ -13015,6 +13015,22 @@
     "views_by_is_from_followers": {
      "0": 439,
      "1": 78
+    }
+   },
+   "2026-12-19": {
+    "follows": 0,
+    "page_follows": 2226,
+    "page_views": 77,
+    "unfollows": 0,
+    "viewers": 333,
+    "views": 1257,
+    "views_by_is_from_ads": {
+     "0": 1257,
+     "1": 0
+    },
+    "views_by_is_from_followers": {
+     "0": 701,
+     "1": 556
     }
    }
   },
@@ -15297,7 +15313,7 @@
    "2026-12-18": {
     "accounts_engaged": 1,
     "comments": 0,
-    "follows": 0,
+    "follows": 1,
     "likes": 1,
     "profile_links_taps": 0,
     "reach": 65,
@@ -15306,6 +15322,19 @@
     "total_interactions": 1,
     "unfollows": 0,
     "views": 342
+   },
+   "2026-12-19": {
+    "accounts_engaged": 43,
+    "comments": 0,
+    "follows": 0,
+    "likes": 40,
+    "profile_links_taps": 0,
+    "reach": 1102,
+    "saves": 0,
+    "shares": 3,
+    "total_interactions": 45,
+    "unfollows": 0,
+    "views": 2828
    }
   }
  },
@@ -16310,7 +16339,8 @@
    "2026-12-15": 13086,
    "2026-12-16": 12004,
    "2026-12-17": 11466,
-   "2026-12-18": 11029
+   "2026-12-18": 11029,
+   "2026-12-19": 10295
   },
   "instagram": {
    "2026-07-25": 4267,
@@ -16459,8 +16489,9 @@
    "2026-12-15": 10415,
    "2026-12-16": 10351,
    "2026-12-17": 10333,
-   "2026-12-18": 10327
+   "2026-12-18": 10327,
+   "2026-12-19": 10452
   }
  },
- "updated": "2026-12-19T12:04:10.092333+00:00"
+ "updated": "2026-12-20T12:12:49.909815+00:00"
 }
