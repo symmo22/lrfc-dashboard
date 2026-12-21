@@ -135,28 +135,28 @@
     "published_at": "2026-11-15T10:50:45+0000"
   },
   "17933546034186246": {
-    "age_hours_at_last_check": 14.5,
+    "age_hours_at_last_check": 21.5,
     "below_five": [],
-    "checks": 4,
+    "checks": 5,
     "first_seen": "2026-12-20T13:45+00:00",
     "id": "17933546034186246",
-    "last_checked": "2026-12-21T02:37+00:00",
+    "last_checked": "2026-12-21T09:38+00:00",
     "media_type": "IMAGE",
     "metrics": {
       "follows": 0,
       "link_clicks": 0,
       "profile_visits": 1,
-      "reach": 458,
+      "reach": 479,
       "replies": 0,
       "shares": 0,
       "total_interactions": 10,
-      "views": 551
+      "views": 574
     },
     "navigation": {
-      "swipe_forward": 39,
-      "tap_back": 27,
-      "tap_exit": 94,
-      "tap_forward": 316
+      "swipe_forward": 41,
+      "tap_back": 28,
+      "tap_exit": 99,
+      "tap_forward": 326
     },
     "permalink": "https://www.instagram.com/stories/leamingtonrfc/4056297609393259109",
     "published_at": "2026-12-20T12:06:17+0000"
@@ -432,28 +432,28 @@
     "published_at": "2026-11-14T20:30:50+0000"
   },
   "18028545431719773": {
-    "age_hours_at_last_check": 15.6,
+    "age_hours_at_last_check": 22.6,
     "below_five": [],
-    "checks": 4,
+    "checks": 5,
     "first_seen": "2026-12-20T13:45+00:00",
     "id": "18028545431719773",
-    "last_checked": "2026-12-21T02:37+00:00",
+    "last_checked": "2026-12-21T09:38+00:00",
     "media_type": "VIDEO",
     "metrics": {
       "follows": 0,
       "link_clicks": 0,
       "profile_visits": 1,
-      "reach": 508,
+      "reach": 527,
       "replies": 0,
       "shares": 0,
       "total_interactions": 7,
-      "views": 590
+      "views": 614
     },
     "navigation": {
-      "swipe_forward": 45,
-      "tap_back": 9,
-      "tap_exit": 73,
-      "tap_forward": 401
+      "swipe_forward": 47,
+      "tap_back": 10,
+      "tap_exit": 75,
+      "tap_forward": 414
     },
     "permalink": "https://www.instagram.com/stories/leamingtonrfc/4056264416375881246",
     "published_at": "2026-12-20T11:00:19+0000"
