@@ -1026,28 +1026,28 @@
     "published_at": "2026-12-05T15:51:05+0000"
   },
   "18138573271896516": {
-    "age_hours_at_last_check": 13.0,
+    "age_hours_at_last_check": 20.3,
     "below_five": [],
-    "checks": 3,
+    "checks": 4,
     "first_seen": "2026-12-25T15:09+00:00",
     "id": "18138573271896516",
-    "last_checked": "2026-12-26T01:43+00:00",
+    "last_checked": "2026-12-26T09:01+00:00",
     "media_type": "VIDEO",
     "metrics": {
       "follows": 0,
       "link_clicks": 0,
       "profile_visits": 0,
-      "reach": 299,
+      "reach": 307,
       "replies": 0,
       "shares": 0,
-      "total_interactions": 8,
-      "views": 380
+      "total_interactions": 0,
+      "views": 395
     },
     "navigation": {
-      "swipe_forward": 53,
+      "swipe_forward": 54,
       "tap_back": 6,
-      "tap_exit": 97,
-      "tap_forward": 195
+      "tap_exit": 98,
+      "tap_forward": 201
     },
     "permalink": "https://www.instagram.com/stories/leamingtonrfc/4059939936815010972",
     "published_at": "2026-12-25T12:42:56+0000"
